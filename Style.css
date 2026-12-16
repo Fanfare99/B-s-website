@@ -188,9 +188,9 @@ background: var(--blue);
   border: 1px solid #274b82;
   border-radius: 15px;
   min-height: 350px;
-  overflow:hidden
-  box-shadow: 0 20px 80px rgba(40, 120, 255, 0.15);
-  transform: rotate{2deg};
+  overflow:hidden;
+  box-shadow:0 20px 80px rgba(40, 120, 255, 0.15);
+  transform: rotate(2deg);
 }
 
 .browser-bar {
@@ -200,10 +200,10 @@ background: var(--blue);
   gap: 7px;
 }
 
-.browser-bar span: {
+.browser-bar span {
   width: 9px;
   height: 9px;
-  back-ground: var (--blue);
+  background: var(--blue);
   border-radius: 50%;
 }
 
@@ -365,7 +365,7 @@ background: var(--blue);
 }
 
 .portfolio-card {
-  background: var(--card)
+  background: var(--card);
   border: 1px solid #202b3b;
   border-radius: 10px;
   overflow: hidden;
@@ -424,7 +424,7 @@ background: linear-gradient(135deg,#174d91,#0c1529);
   margin:auto;
 }
 
-.cantact > p:not (.eyebrow) {
+.cantact > p:not .eyebrow {
   color:var(--grey);
   margin: 25px 0 35px;
 }
@@ -469,7 +469,7 @@ footer p{
 
   .hero-buttons,
   .hero-stats {
-  .justify-content:center;
+  .justify-content: center;
   }
 
   .hero-visual {
