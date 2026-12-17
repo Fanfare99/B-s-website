@@ -469,7 +469,7 @@ footer p{
 
   .hero-buttons,
   .hero-stats {
-  .justify-content: center;
+    justify-content: center;
   }
 
   .hero-visual {
